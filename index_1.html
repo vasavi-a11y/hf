@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<head>
+
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CARE CHF Patient Assessment</title>
+
+
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+
+
+<body>
+
+
+    <h2>CARE CHF Patient Assessment Form</h2>
+
+
+
+
+    <form id="chfForm">
+
+    
+        <fieldset>
+
+        
+            <legend>Patient Information</legend>
+
+        
+            <div class="row">
+
+            
+                <div>
+
+                    <label>Assessed by:</label>                     <input type="text" id="assessed_by" />                 </div>
+
+            
+                <div>
+
+                    <label>Date of Assessment:</label>                     <input type="date" id="assessment_date" />                 </div>
+
+            
+                <div>
+
+                    <label>HF ID:</label>                     <input type="text" id="hf_id" />                 </div>
+
+            
+                <div>
+
+                    <label>CARE MR No:</label>                     <input type="text" id="care_mr_no" />                 </div>
+
+            
+                <div>
+
+                    <label>Visit Type:</label>                     <select id="visit_type">
+
+                        <option>Inpatient</option>
+
+                        <option>Outpatient</option>
+
+                        <option>Home</option>
+
+                    </select>                 </div>
+
+            
+                <div>
+
+                    <label>Patient Name:</label>                     <input type="text" id="patient_name" required />                 </div>
+
+            
+                <div>
+
+                    <label>Gender:</label>                     <select id="gender">
+
+                        <option>Male</option>
+
+                        <option>Female</option>
+
+                        <option>Other</option>
+
+                    </select>                 </div>
+
+            
+                <div>
+
+                    <label>Date of Birth:</label>                     <input type="date" id="dob" />                 </div>
+
+            
+                <div>
+
+                    <label>Phone No:</label>                     <input type="tel" id="phone" maxlength="10" />                 </div>
+
+            
+                <div>
+
+                    <label>Address:</label>                     <input type="text" id="address" />                 </div>
+
+            
+                <div>
+
+                    <label>Highest Education Level:</label>                     <select id="education">
+
+                        <option>Primary</option>
+
+                        <option>Secondary</option>
+
+                        <option>Graduate</option>
+
+                        <option>Post Graduate</option>
+
+                        <option>None</option>
+
+                    </select>                 </div>
+
+            
+                <div>
+
+                    <label>Monthly Income:</label>                     <input type="number" id="income" />                 </div>
+
+            
+                <div>
+
+                    <label>Occupation:</label>                     <input type="text" id="occupation" />                 </div>
+
+            
+                <div>
+
+                    <label>Caregiver Name & Relationship:</label>                     <input type="text" id="caregiver" />                 </div>
+
+            
+                <div>
+
+                    <label>Caregiver Phone:</label>                     <input type="text" id="caregiver_phone" />                 </div>
+
+            
+                <div>
+
+                    <label>Insurance / Payment Mode:</label>                     <select id="insurance">
+
+                        <option>Private Insurance</option>
+
+                        <option>Government Reimbursement</option>
+
+                        <option>Arogyasree</option>
+
+                        <option>Direct</option>
+
+                    </select>                 </div>
+
+            
+                <div>
+
+                    <label>Date of Visit/Hospitalization:</label>                     <input type="date" id="visit_date" />                 </div>
+
+            
+                <div>
+
+                    <label>Date of Discharge:</label>                     <input type="date" id="discharge_date" />                 </div>
+
+            
+                <div>
+
+                    <label>Treating Cardiologist:</label>                     <input type="text" id="treating_cardiologist" />                 </div>
+
+            
+                <div>
+
+                    <label>Referring Doctor:</label>                     <input type="text" id="referring_doctor" />                 </div>
+
+            
+                <div>
+
+                    <label>Referred From (Dept/Practice):</label>                     <input type="text" id="referred_from" />                 </div>
+
+                </div>
+
+            </fieldset>
+
+
+
+
+    
+        <div class="submit-btn">
+
+            <button type="button" onclick="submitForm()">Submit</button>         </div>
+
+        </form>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+
+
+</html>

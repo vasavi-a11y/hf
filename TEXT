@@ -1,0 +1,44 @@
+CREATE DATABASE chf_care;
+USE chf_care;
+
+CREATE TABLE chf_patient_assessments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    -- Assessment Info
+    assessed_by VARCHAR(100),
+    assessment_date DATE,
+
+    -- Patient Identifiers
+    hf_id VARCHAR(50),
+    care_mr_no VARCHAR(50),
+    visit_type ENUM('Inpatient','Outpatient','Home'),
+    patient_name VARCHAR(100) NOT NULL,
+    gender ENUM('Male','Female','Other'),
+    dob DATE,
+    phone VARCHAR(15),
+    address VARCHAR(255),
+
+    -- Socioeconomic Info
+    education ENUM('Primary','Secondary','Graduate','Post Graduate','None'),
+    income DECIMAL(12,2),
+    occupation VARCHAR(100),
+
+    -- Caregiver Info
+    caregiver_name VARCHAR(100),   -- store name or relationship here
+    caregiver_phone VARCHAR(15),
+
+    -- Visit / Hospital Info
+    insurance ENUM('Private Insurance','Government Reimbursement','Arogyasree','Direct'),
+    visit_date DATE,
+    discharge_date DATE,
+
+    -- Doctor / Referral Info
+    treating_cardiologist VARCHAR(100),
+    referring_doctor VARCHAR(100),
+    referred_from VARCHAR(100),
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Check data
+SELECT * FROM chf_patient_assessments;
